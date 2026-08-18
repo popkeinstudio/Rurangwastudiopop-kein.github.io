@@ -1,0 +1,1589 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- 2. Brand Title -->
+  <title>Rurangwa Image Studio | Official Site</title>
+  <meta name="description" content="Explore portfolio works, photography services, printing, scanning, and Irembo E-Services by Rurangwa Image Studio in Huye, Butare town. Created by Pop kein.">
+  <meta name="robots" content="index, follow">
+
+  <!-- 1. Favicon Links for Google Search -->
+  <link rel="icon" type="image/png" sizes="48x48" href="/favicon.png">
+  <link rel="apple-touch-icon" href="/favicon.png">
+
+  <!-- Open Graph / Facebook / WhatsApp Social Preview Tags -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://rurangwastudiokein.netlify.app/">
+  <meta property="og:site_name" content="Rurangwa Image Studio">
+  <meta property="og:title" content="Rurangwa Image Studio | Official AI Media Hub & E-Services">
+  <meta property="og:description" content="Explore portfolio works, photography services, printing, scanning, and Irembo E-Services in Huye, Butare.">
+  <meta property="og:image" content="https://lh3.googleusercontent.com/d/1lXVYBRH70Y1kk6H31RXO_gvdxlh7XOPQ">
+
+  <!-- 3. WebSite Schema (tells Google your brand name) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "Rurangwa Image Studio",
+    "alternateName": "Rurangwa Studio",
+    "url": "https://rurangwastudiokein.netlify.app/"
+  }
+  </script>
+
+  <!-- Schema.org Structured Data (JSON-LD) for Search Engines -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "Rurangwa Image Studio",
+    "image": "https://lh3.googleusercontent.com/d/1lXVYBRH70Y1kk6H31RXO_gvdxlh7XOPQ",
+    "telephone": "+250788336694",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Huye, Butare",
+      "addressCountry": "RW"
+    },
+    "priceRange": "50 RWF - 1000 RWF",
+    "url": "https://rurangwastudiokein.netlify.app/"
+  }
+  </script>
+
+  <!-- Firebase SDKs for Real-Time Online Database -->
+  <script src="https://www.gstatic.com/firebasejs/10.8.0/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.8.0/firebase-auth-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.8.0/firebase-firestore-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.8.0/firebase-storage-compat.js"></script>
+
+  <script>
+    // Replace with your Firebase Project Config details!
+    const firebaseConfig = {
+      apiKey: "YOUR_API_KEY",
+      authDomain: "rurangwaimagestudio.firebaseapp.com",
+      projectId: "YOUR_PROJECT_ID",
+      storageBucket: "YOUR_PROJECT_ID.appspot.com",
+      messagingSenderId: "YOUR_SENDER_ID",
+      appId: "YOUR_APP_ID"
+    };
+
+    // Initialize Firebase
+    if (!firebase.apps.length) {
+      firebase.initializeApp(firebaseConfig);
+    }
+    const db = firebase.firestore();
+    const storage = firebase.storage();
+    const auth = firebase.auth();
+  </script>
+
+  <!-- Fonts & Icons -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <!-- GOOGLE TRANSLATE ENGINE SCRIPT -->
+  <script type="text/javascript">
+    function googleTranslateElementInit() {
+      new google.translate.TranslateElement({
+        pageLanguage: 'en',
+        layout: google.translate.TranslateElement.InlineLayout.SIMPLE,
+        autoDisplay: false
+      }, 'google_translate_element');
+    }
+  </script>
+  <script type="text/javascript" src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+
+  <style>
+    @page {
+      size: A4 portrait;
+      margin: 0.8cm;
+    }
+
+    :root {
+      --primary-accent: #ff007f;
+      --primary-gradient: linear-gradient(135deg, #ff007f, #7000ff);
+      --bg-color: #050515;
+      --card-bg: #0d0e2e;
+      --text-color: #00f0ff;
+      --text-dim: #a0a5b5;
+      --border-color: #7000ff;
+      --input-bg: rgba(18, 19, 62, 0.9);
+      --base-font-size: 14px;
+      --whatsapp-color: #25d366;
+      --instagram-color: #d6249f;
+      --accent-color: #00f2fe;
+    }
+
+    /* THEMES */
+    body.theme-light { --bg-color: #f8fafc; --card-bg: #ffffff; --text-color: #0f172a; --border-color: #e2e8f0; --input-bg: #f1f5f9; --primary-accent: #2563eb; --primary-gradient: linear-gradient(135deg, #2563eb, #06b6d4); }
+    body.theme-dark { --bg-color: #0b1120; --card-bg: #1e293b; --text-color: #f8fafc; --border-color: #334155; --input-bg: #0f172a; --primary-accent: #2563eb; --primary-gradient: linear-gradient(135deg, #2563eb, #06b6d4); }
+    body.theme-neon { --bg-color: #050515; --card-bg: #0d0e2e; --text-color: #00f0ff; --border-color: #7000ff; --input-bg: rgba(18, 19, 62, 0.9); --primary-accent: #ff007f; --primary-gradient: linear-gradient(135deg, #ff007f, #7000ff); }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Plus Jakarta Sans', sans-serif; }
+    body { background-color: var(--bg-color); color: var(--text-color); font-size: var(--base-font-size); line-height: 1.5; transition: all 0.3s ease; overflow-x: hidden; }
+
+    img { max-width: 100%; height: auto; display: block; border-radius: 8px; object-fit: cover; cursor: pointer; }
+
+    /* INTRO VIDEO OVERLAY */
+    #intro-video-overlay {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100vw;
+      height: 100vh;
+      background-color: #000;
+      z-index: 999999;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      overflow: hidden;
+      transition: opacity 0.5s ease;
+    }
+
+    #intro-video-overlay video {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    /* INTEGRATED LOADER OVERLAY */
+    #loader-overlay {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100vw;
+      height: 100vh;
+      background: rgba(13, 15, 18, 0.9);
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      z-index: 99999;
+      opacity: 1;
+      transition: opacity 0.1s ease, visibility 0.1s ease;
+    }
+
+    #loader-overlay.hidden {
+      opacity: 0;
+      visibility: hidden;
+      display: none !important;
+    }
+
+    .spinner {
+      width: 50px;
+      height: 50px;
+      border: 4px solid rgba(255, 255, 255, 0.1);
+      border-left-color: var(--accent-color);
+      border-top-color: #ff6600;
+      border-radius: 50%;
+      animation: spin 0.6s linear infinite;
+    }
+
+    .loader-text {
+      margin-top: 12px;
+      font-size: 1rem;
+      font-weight: 700;
+      letter-spacing: 1px;
+      color: var(--accent-color);
+    }
+
+    @keyframes spin {
+      0% { transform: rotate(0deg); }
+      100% { transform: rotate(360deg); }
+    }
+
+    /* BLUR SCREEN EFFECT */
+    #app-content-wrapper.blurred {
+      filter: blur(8px);
+      pointer-events: none;
+      user-select: none;
+      transition: filter 0.3s ease;
+    }
+
+    /* FLOATING ACTION BUTTONS CONTAINER */
+    .floating-container {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+      z-index: 9990;
+    }
+
+    /* FLOATING BUTTON BASE STYLES */
+    .float-btn {
+      position: relative;
+      width: 60px;
+      height: 60px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #ffffff;
+      font-size: 32px;
+      text-decoration: none;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+      transition: transform 0.2s ease;
+    }
+
+    .float-btn:hover {
+      transform: scale(1.1);
+      color: #ffffff;
+    }
+
+    .float-btn.whatsapp { background-color: var(--whatsapp-color); }
+    .float-btn.instagram { background: radial-gradient(circle at 30% 107%, #fdf497 0%, #fdf497 5%, #fd5949 45%, #d6249f 60%, #285aebe6 90%); }
+
+    /* ANIMATED EXPANDING PULSE RING */
+    .pulse-ring {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      width: 100%;
+      height: 100%;
+      border-radius: 50%;
+      border: 3px solid currentColor;
+      animation: pulse-ring-animation 2s infinite ease-out;
+      pointer-events: none;
+    }
+
+    .whatsapp .pulse-ring { color: var(--whatsapp-color); }
+    .instagram .pulse-ring { color: var(--instagram-color); }
+
+    @keyframes pulse-ring-animation {
+      0% { width: 60px; height: 60px; opacity: 0.8; }
+      100% { width: 100px; height: 100px; opacity: 0; }
+    }
+
+    /* NAV & BUTTON STYLES */
+    .instagram-nav-btn {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
+      color: #ffffff !important;
+      padding: 6px 12px;
+      border-radius: 20px;
+      font-weight: 700;
+      text-decoration: none;
+      transition: all 0.3s ease;
+      box-shadow: 0 0 10px rgba(225, 48, 108, 0.4);
+    }
+    .instagram-nav-btn:hover { transform: scale(1.05); box-shadow: 0 0 15px rgba(225, 48, 108, 0.8); }
+
+    .btn-submit { width: 100%; padding: 12px; background: var(--primary-gradient); color: white; border: none; border-radius: 8px; font-weight: bold; font-size: 0.9rem; cursor: pointer; transition: 0.3s; margin-top: 0.4rem; text-shadow: 0 0 4px rgba(0,0,0,0.5); }
+    .btn-submit:hover { opacity: 0.95; transform: translateY(-1px); box-shadow: 0 0 12px var(--primary-accent); }
+    .btn-download { background: linear-gradient(135deg, #00b4db, #0083b0) !important; margin-top: 8px; display: inline-flex; align-items: center; justify-content: center; gap: 8px; text-decoration: none; }
+    .custom-input, .settings-select { width: 100%; padding: 10px 14px; border: 1px solid var(--border-color); border-radius: 8px; font-size: 0.85rem; outline: none; transition: 0.3s; background: rgba(18, 19, 62, 0.9); color: var(--text-color); }
+
+    /* HEADER & NAVIGATION */
+    header { background: var(--card-bg); color: var(--text-color); padding: 0.8rem 1rem; position: sticky; top: 0; z-index: 1000; border-bottom: 1px solid var(--border-color); box-shadow: 0 0 10px rgba(112, 0, 255, 0.3); }
+    .nav-container { max-width: 1400px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap; }
+    
+    .brand-left-group { display: flex; flex-direction: column; gap: 8px; }
+    .logo-container { display: flex; align-items: center; gap: 12px; text-decoration: none; cursor: pointer; }
+
+    /* ANIMATED ORANGE GRADIENT STORY RING */
+    .story-ring-wrapper {
+      position: relative;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      padding: 3px;
+      background: linear-gradient(45deg, #ff5100, #ff8c00, #ff3300, #ffa500);
+      background-size: 300% 300%;
+      animation: orangeGradientSpin 3s ease infinite;
+      box-shadow: 0 0 12px rgba(255, 120, 0, 0.6);
+      flex-shrink: 0;
+    }
+
+    .story-ring-wrapper .brand-logo-img {
+      width: 100%;
+      height: 100%;
+      border-radius: 50%;
+      border: 2px solid var(--card-bg);
+      box-shadow: none;
+      object-fit: cover;
+      transition: transform 0.3s ease;
+    }
+
+    .logo-container:hover .story-ring-wrapper .brand-logo-img {
+      transform: scale(1.05);
+    }
+
+    @keyframes orangeGradientSpin {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    .logo-text h1 { font-size: 1.05rem; font-weight: 800; color: var(--text-color); margin: 0; display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+    .pop-kein-badge { background: var(--primary-gradient); color: #fff; font-size: 0.65rem; padding: 2px 8px; border-radius: 12px; font-weight: 800; text-transform: uppercase; }
+    
+    .top-left-nav-buttons { display: flex; align-items: center; gap: 8px; margin-top: 2px; }
+    .pill-btn {
+      display: inline-flex; align-items: center; gap: 6px;
+      padding: 5px 12px; border-radius: 20px;
+      border: 1px solid var(--border-color);
+      background: var(--input-bg); color: #00f0ff;
+      font-size: 0.78rem; font-weight: 700;
+      cursor: pointer; text-decoration: none; transition: 0.2s ease;
+    }
+    .pill-btn:hover { background: var(--primary-gradient); color: white; border-color: transparent; box-shadow: 0 0 10px var(--primary-accent); }
+
+    .search-nav-bar { display: flex; align-items: center; background: var(--input-bg); border: 1px solid var(--border-color); border-radius: 20px; padding: 4px 12px; width: 220px; }
+    .search-nav-bar input { background: transparent; border: none; color: var(--text-color); outline: none; width: 100%; font-size: 0.82rem; padding: 4px; }
+
+    .hidden-menu { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+    .hidden-menu ul { display: flex; list-style: none; gap: 12px; align-items: center; }
+    .hidden-menu a { color: var(--text-color); text-decoration: none; font-size: 0.85rem; font-weight: 600; transition: color 0.2s; }
+    .hidden-menu a:hover { color: #ff007f; text-shadow: 0 0 5px #ff007f; }
+
+    .header-user-btn { display: flex; align-items: center; gap: 6px; background: var(--input-bg); padding: 6px 10px; border-radius: 20px; border: 1px solid var(--border-color); cursor: pointer; white-space: nowrap; }
+
+    /* LAYOUT & SIDEBAR */
+    .page-layout { display: flex; gap: 1rem; max-width: 1400px; margin: 0.8rem auto; padding: 0 0.8rem; }
+    .main-content { flex: 1; min-width: 0; }
+    
+    .hero-container {
+      position: relative; width: 100%; height: 400px;
+      display: flex; justify-content: center; align-items: center;
+      overflow: hidden; border-radius: 16px; margin-bottom: 1rem;
+      box-shadow: 0 0 20px rgba(255, 0, 127, 0.4); border: 1px solid var(--border-color);
+    }
+    .hero-video { position: absolute; top: 50%; left: 50%; min-width: 100%; min-height: 100%; transform: translate(-50%, -50%); object-fit: cover; z-index: 1; }
+    .hero-overlay { position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: rgba(5, 5, 21, 0.65); z-index: 2; }
+    .hero-content { position: relative; z-index: 3; text-align: center; color: #ffffff; padding: 1.5rem 1rem; }
+    .hero-content h1 { font-size: 1.5rem; margin-bottom: 0.4rem; font-weight: 800; text-shadow: 0 0 10px #ff007f; }
+    .hero-content p { font-size: 0.95rem; max-width: 850px; margin: 0 auto; opacity: 0.95; line-height: 1.5; }
+
+    .services-list-container { background: var(--card-bg); border-radius: 12px; padding: 1rem; margin-bottom: 1rem; border: 1px solid var(--border-color); }
+    .services-list-container h2 { font-size: 1.1rem; margin-bottom: 0.8rem; color: #00f0ff; display: flex; align-items: center; gap: 8px; }
+    .services-ul { list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 10px; }
+    .services-ul li { background: var(--input-bg); border: 1px solid var(--border-color); padding: 10px 12px; border-radius: 8px; display: flex; justify-content: space-between; align-items: center; font-weight: 600; font-size: 0.85rem; }
+    .services-ul li .price { color: #ff007f; font-weight: 800; background: rgba(255, 0, 127, 0.15); padding: 4px 8px; border-radius: 6px; border: 1px solid #ff007f; font-size: 0.82rem; white-space: nowrap; }
+
+    /* GALLERY / GRID CARDS */
+    .gallery, .grid, .media-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.5rem; }
+    .card { background: var(--card-bg); border-radius: 12px; padding: 1rem; border: 1px solid var(--border-color); display: flex; flex-direction: column; transition: transform 0.2s, box-shadow 0.2s; box-shadow: 0 4px 15px rgba(0,0,0,0.3); }
+    .card:hover { transform: translateY(-3px); box-shadow: 0 0 12px rgba(112, 0, 255, 0.4); }
+    
+    .card.featured-portrait { grid-column: span 2; border: 2px solid var(--primary-accent); box-shadow: 0 0 20px rgba(255, 0, 127, 0.3); }
+    .card.featured-portrait .image-wrapper { height: 480px; }
+    
+    .image-wrapper { width: 100%; height: 280px; background: var(--input-bg); border-radius: 8px; overflow: hidden; margin-bottom: 0.8rem; position: relative; display: flex; align-items: center; justify-content: center; cursor: pointer; }
+    
+    .card img.main-card-img { 
+      width: 100%; height: 100%; object-fit: cover; object-position: top center; 
+      transition: transform 0.3s ease, filter 0.3s ease; 
+      filter: brightness(1.15) contrast(1.08) saturate(1.1);
+      image-rendering: -webkit-optimize-contrast; image-rendering: crisp-edges;
+    }
+
+    .image-wrapper:hover img.main-card-img { transform: scale(1.03); }
+    .card h3 { margin-bottom: 0.4rem; font-size: 1rem; color: #00f0ff; }
+    .card p { font-size: 0.85rem; opacity: 0.9; margin-bottom: 10px; flex: 1; line-height: 1.5; }
+
+    /* REVIEWS SECTION & CREATOR BADGE */
+    .info-section-card { background: var(--card-bg); border: 1px solid var(--border-color); border-radius: 12px; padding: 1rem; margin-top: 1rem; }
+    .info-section-card h2 { font-size: 1.1rem; margin-bottom: 0.8rem; color: #00f0ff; }
+    
+    /* Pop Kein Creator Notice Box Above Comments */
+    .pop-kein-author-banner {
+      background: linear-gradient(135deg, rgba(255,0,127,0.15), rgba(112,0,255,0.2));
+      border: 1px solid var(--primary-accent);
+      border-radius: 8px;
+      padding: 10px 14px;
+      margin-bottom: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    .pop-kein-author-banner .author-text {
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: #fff;
+    }
+    .pop-kein-author-banner .author-text span {
+      color: #ff007f;
+      text-transform: uppercase;
+    }
+
+    .rating-stars { display: flex; gap: 6px; margin: 8px 0; color: #ffb703; font-size: 1.2rem; cursor: pointer; }
+    .rating-stars i:hover, .rating-stars i.active { color: #ff007f; }
+    .comments-list { display: flex; flex-direction: column; gap: 10px; margin-top: 1rem; }
+    .comment-item { background: var(--input-bg); border: 1px solid var(--border-color); border-radius: 8px; padding: 10px 12px; }
+    .comment-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 6px; flex-wrap: wrap; gap: 4px; }
+    .comment-header-inner { display: flex; align-items: center; gap: 8px; }
+    .comment-avatar { width: 30px; height: 30px; border-radius: 50%; object-fit: cover; border: 2px solid #00f0ff; flex-shrink: 0; }
+    .comment-author { font-weight: 700; font-size: 0.85rem; color: #00f0ff; }
+    .comment-rating { color: #ffb703; font-size: 0.8rem; }
+    .comment-body { font-size: 0.82rem; opacity: 0.9; word-break: break-word; }
+
+    /* MODALS & PERMISSIONS */
+    .modal-overlay { position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(5, 5, 21, 0.85); backdrop-filter: blur(8px); display: none; justify-content: center; align-items: center; z-index: 9995; padding: 1rem; }
+    .modal-content { background: var(--card-bg); color: var(--text-color); width: 100%; max-width: 440px; border-radius: 16px; padding: 1.2rem; box-shadow: 0 0 30px rgba(112, 0, 255, 0.5); border: 1px solid var(--border-color); text-align: center; max-height: 85vh; overflow-y: auto; }
+    .modal-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 1rem; border-bottom: 1px solid var(--border-color); padding-bottom: 8px; }
+    .modal-close { background: none; border: none; font-size: 1.2rem; cursor: pointer; color: #94a3b8; padding: 4px 8px; }
+    
+    .settings-logo-img { width: 60px; height: 60px; border-radius: 50%; border: 2px solid #00f0ff; margin: 0 auto 10px; box-shadow: 0 0 10px #00f0ff; object-fit: cover; }
+
+    .permission-item { display: flex; justify-content: space-between; align-items: center; background: var(--input-bg); padding: 10px 12px; border-radius: 8px; margin-bottom: 8px; border: 1px solid var(--border-color); font-size: 0.82rem; }
+    .permission-item span { display: flex; align-items: center; gap: 8px; font-weight: 600; }
+    .permission-item input[type="checkbox"] { accent-color: var(--primary-accent); width: 18px; height: 18px; cursor: pointer; }
+
+    .profile-camera-avatar {
+      width: 90px; height: 90px; border-radius: 50%; margin: 0 auto 12px;
+      background: var(--input-bg); border: 3px solid #00f0ff;
+      display: flex; align-items: center; justify-content: center;
+      color: #ff007f; font-size: 2rem; box-shadow: 0 0 15px rgba(0, 240, 255, 0.4);
+      cursor: pointer; position: relative; overflow: hidden; transition: 0.3s;
+    }
+    .profile-camera-avatar:hover { border-color: #ff007f; transform: scale(1.03); }
+    .profile-camera-avatar img { width: 100%; height: 100%; object-fit: cover; }
+    .avatar-overlay-text { position: absolute; bottom: 0; width: 100%; background: rgba(0,0,0,0.65); color: #00f0ff; font-size: 0.65rem; font-weight: 700; padding: 2px 0; text-align: center; }
+
+    .google-signin-btn {
+      display: flex; align-items: center; justify-content: center; gap: 10px;
+      width: 100%; background: #ffffff; color: #3c4043;
+      border: 1px solid #dadce0; border-radius: 8px; padding: 10px 16px;
+      font-size: 0.9rem; font-weight: 600; cursor: pointer;
+      transition: background-color 0.2s, box-shadow 0.2s; margin-top: 15px;
+    }
+    .google-signin-btn:hover { background-color: #f8f9fa; box-shadow: 0 1px 3px rgba(60,64,67,0.3); }
+    .google-icon { width: 18px; height: 18px; }
+
+    .divider-or { display: flex; align-items: center; text-align: center; margin: 15px 0 5px 0; color: #94a3b8; font-size: 0.75rem; }
+    .divider-or::before, .divider-or::after { content: ''; flex: 1; border-bottom: 1px solid var(--border-color); }
+    .divider-or:not(:empty)::before { margin-right: .5em; }
+    .divider-or:not(:empty)::after { margin-left: .5em; }
+
+    /* LIGHTBOX IMAGE VIEWER MODAL */
+    #image-lightbox-modal {
+      position: fixed; top: 0; left: 0; width: 100%; height: 100%;
+      background: rgba(0, 0, 0, 0.9); backdrop-filter: blur(10px);
+      display: none; justify-content: center; align-items: center;
+      z-index: 10000; padding: 1rem; flex-direction: column;
+    }
+    #image-lightbox-modal img {
+      max-width: 90%; max-height: 80vh; object-fit: contain; border: 2px solid #00f0ff;
+      box-shadow: 0 0 25px rgba(0, 240, 255, 0.6); border-radius: 12px;
+    }
+    .lightbox-close { position: absolute; top: 20px; right: 25px; color: #fff; font-size: 2rem; cursor: pointer; font-weight: bold; }
+
+    /* OFFICIAL KEIN.AI ASSISTANT STYLES */
+    .kein-ai-card {
+      background: linear-gradient(145deg, #0d0e2e, #1a0b36);
+      border: 1px solid #7000ff; border-radius: 16px; padding: 1.2rem;
+      margin-bottom: 1.2rem; box-shadow: 0 0 25px rgba(112, 0, 255, 0.35); position: relative;
+    }
+    .kein-header { display: flex; align-items: center; justify-content: space-between; margin-bottom: 1rem; border-bottom: 1px solid rgba(112, 0, 255, 0.4); padding-bottom: 10px; }
+    .kein-brand { display: flex; align-items: center; gap: 10px; }
+    .kein-logo-2026 {
+      width: 45px; height: 45px; border-radius: 50%;
+      background: linear-gradient(135deg, #00f0ff, #ff007f);
+      display: flex; align-items: center; justify-content: center;
+      box-shadow: 0 0 15px #00f0ff; border: 2px solid #ffffff; flex-shrink: 0;
+    }
+    .kein-logo-2026 i { font-size: 1.4rem; color: #ffffff; }
+    .kein-title-box h3 { font-size: 1.1rem; color: #00f0ff; margin: 0; display: flex; align-items: center; gap: 8px; }
+    .kein-badge-2026 { background: #ff007f; color: white; font-size: 0.6rem; padding: 2px 6px; border-radius: 10px; font-weight: 800; letter-spacing: 0.5px; }
+    .kein-title-box p { font-size: 0.75rem; color: #94a3b8; margin: 0; }
+    .kein-chat-box {
+      max-height: 260px; overflow-y: auto; background: rgba(5, 5, 21, 0.6);
+      border-radius: 10px; padding: 10px; margin-bottom: 10px;
+      border: 1px solid rgba(0, 240, 255, 0.2); font-size: 0.85rem;
+      display: flex; flex-direction: column; gap: 8px;
+    }
+    .kein-msg { padding: 8px 12px; border-radius: 8px; line-height: 1.4; max-width: 90%; }
+    .kein-msg.ai { background: #12133e; color: #00f0ff; border-left: 3px solid #ff007f; align-self: flex-start; }
+    .kein-msg.user { background: #7000ff; color: #ffffff; align-self: flex-end; text-align: right; }
+    .kein-input-wrapper { display: flex; align-items: center; gap: 8px; background: var(--input-bg); border: 1px solid var(--border-color); border-radius: 30px; padding: 4px 8px 4px 16px; }
+    .kein-input-wrapper input { flex: 1; background: transparent; border: none; outline: none; color: var(--text-color); font-size: 0.85rem; }
+    .kein-voice-btn {
+      background: linear-gradient(135deg, #ff007f, #7000ff); border: none; color: white;
+      width: 38px; height: 38px; border-radius: 50%; cursor: pointer;
+      display: flex; align-items: center; justify-content: center; transition: 0.2s;
+    }
+    .kein-voice-btn.recording { background: #ff0055; animation: pulse 1s infinite; box-shadow: 0 0 15px #ff0055; }
+    .kein-send-btn { background: #00f0ff; border: none; color: #050515; padding: 8px 16px; border-radius: 20px; font-weight: 700; cursor: pointer; transition: 0.2s; }
+    @keyframes pulse {
+      0% { transform: scale(1); box-shadow: 0 0 0 0 rgba(255, 0, 127, 0.7); }
+      70% { transform: scale(1.15); box-shadow: 0 0 0 10px rgba(255, 0, 127, 0); }
+      100% { transform: scale(1); box-shadow: 0 0 0 0 rgba(255, 0, 127, 0); }
+    }
+
+    footer { background: var(--card-bg); color: var(--text-color); text-align: center; padding: 1.2rem 1rem; margin-top: 2rem; border-top: 1px solid var(--border-color); font-size: 0.8rem; }
+    footer a { color: #00f0ff; text-decoration: none; }
+
+    /* MOBILE OPTIMIZATIONS */
+    @media (max-width: 768px) {
+      body { font-size: 13px; }
+      .nav-container { justify-content: space-between; gap: 8px; }
+      .search-nav-bar, .hidden-menu ul { display: none; }
+      .logo-text h1 { font-size: 0.9rem; }
+      .story-ring-wrapper { width: 40px; height: 40px; padding: 2px; }
+      .header-user-btn { padding: 4px 8px; font-size: 0.75rem; }
+      
+      .hero-container { height: 300px; }
+      .hero-content h1 { font-size: 1.2rem; }
+      .hero-content p { font-size: 0.85rem; }
+
+      .page-layout { padding: 0 0.5rem; margin: 0.5rem auto; }
+      .grid, .gallery, .media-grid { grid-template-columns: 1fr; gap: 1rem; }
+      .card.featured-portrait { grid-column: span 1; }
+      .card.featured-portrait .image-wrapper { height: 320px; }
+      .services-ul { grid-template-columns: 1fr; gap: 8px; }
+      
+      .floating-container { bottom: 15px; right: 15px; gap: 12px; }
+      .float-btn { width: 50px; height: 50px; font-size: 26px; }
+      .modal-content { padding: 1rem; width: 95%; max-height: 90vh; }
+    }
+  </style>
+</head>
+<body class="theme-neon">
+
+  <!-- FULL SCREEN INTRO VIDEO OVERLAY -->
+  <div id="intro-video-overlay">
+    <video id="introVideo" autoplay muted playsinline>
+      <source src="my-intro.mp4" type="video/mp4">
+      Your browser does not support the video tag.
+    </video>
+  </div>
+
+  <!-- COMBINED LOADING OVERLAY -->
+  <div id="loader-overlay" class="hidden">
+    <div class="spinner"></div>
+    <div class="loader-text">Loading Studio...</div>
+  </div>
+
+  <!-- FLOATING ACTION BUTTONS -->
+  <div class="floating-container">
+    <a href="https://wa.me/250788336694?text=Hello%20Rurangwa%20Image%20Studio,%20I%20would%20like%20to%20inquire%20about%20your%20services." class="float-btn whatsapp" target="_blank" title="WhatsApp">
+      <span class="pulse-ring"></span>
+      <i class="fa-brands fa-whatsapp"></i>
+    </a>
+    <a href="https://www.instagram.com/pop_kein?igsh=MXBndTM4ZmdzajNzZw==" class="float-btn instagram" target="_blank" title="Instagram">
+      <span class="pulse-ring"></span>
+      <i class="fa-brands fa-instagram"></i>
+    </a>
+  </div>
+
+  <!-- MAIN APP WRAPPER -->
+  <div id="app-content-wrapper">
+
+    <!-- MAIN HEADER -->
+    <header>
+      <div class="nav-container">
+        <div class="brand-left-group">
+          <div class="logo-container" onclick="openLightbox('https://lh3.googleusercontent.com/d/1lXVYBRH70Y1kk6H31RXO_gvdxlh7XOPQ')" title="Click to view Logo">
+            <!-- Animated Orange Gradient Story Ring Wrapper -->
+            <div class="story-ring-wrapper" id="header-story-ring">
+              <img src="https://lh3.googleusercontent.com/d/1lXVYBRH70Y1kk6H31RXO_gvdxlh7XOPQ" alt="Rurangwa Studio Logo" class="brand-logo-img">
+            </div>
+            
+            <div class="logo-text">
+              <h1>
+                Rurangwa Studio
+                <span class="pop-kein-badge">POP KEIN</span>
+              </h1>
+            </div>
+          </div>
+
+          <div class="top-left-nav-buttons">
+            <button class="pill-btn" onclick="openModal('about-modal')">
+              <i class="fa-solid fa-circle-info"></i> About Us
+            </button>
+            <button class="pill-btn" onclick="openModal('privacy-modal')">
+              <i class="fa-solid fa-user-shield"></i> Privacy & Policy
+            </button>
+          </div>
+        </div>
+
+        <div class="search-nav-bar">
+          <i class="fa-solid fa-magnifying-glass" style="color: #64748b; font-size: 0.8rem;"></i>
+          <input type="text" placeholder="Search studio services..." onkeydown="if(event.key==='Enter') executeKeinSearchFromTop(this.value)">
+        </div>
+
+        <nav class="hidden-menu">
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#kein-ai">Kein.ai Assistant</a></li>
+            <li><a href="#portfolio">Portfolio</a></li>
+            <li><a href="#reviews">Reviews</a></li>
+            <li>
+              <a href="https://www.instagram.com/pop_kein?igsh=MXBndTM4ZmdzajNzZw==" target="_blank" class="instagram-nav-btn" title="Follow Pop Kein on Official Instagram">
+                <i class="fa-brands fa-instagram" style="font-size: 1.2rem;"></i>
+                <span>Instagram</span>
+              </a>
+            </li>
+          </ul>
+          
+          <div class="header-user-btn" onclick="openModal('profile-modal')">
+            <i class="fa-solid fa-camera" style="color: #00f0ff;"></i>
+            <span id="nav-user-name" style="font-size: 0.82rem; font-weight: 700;">Account</span>
+          </div>
+
+          <div class="header-user-btn" onclick="openModal('settings-modal')" title="Open Settings">
+            <i class="fa-solid fa-gear" style="color: #00f0ff;"></i>
+            <span style="font-size: 0.82rem; font-weight: 700;">Settings</span>
+          </div>
+
+          <div class="translate-container">
+            <div id="google_translate_element"></div>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <!-- PAGE CONTENT -->
+    <div class="page-layout" id="home">
+      <main class="main-content">
+        
+        <!-- HERO VIDEO SECTION -->
+        <section class="hero-container">
+          <video class="hero-video" autoplay loop muted playsinline>
+            <source src="hero-bg.mp4" type="video/mp4">
+            <source src="hero-bg.webm" type="video/webm">
+            Your browser does not support the video tag.
+          </video>
+          <div class="hero-overlay"></div>
+          <div class="hero-content">
+            <h1>AI Media Hub & Government E-Services Portal</h1>
+            <p>Providing high-definition photography, instant color printing, precision scanning, and authorized Irembo e-services in Huye, Butare town, Rwanda.</p>
+          </div>
+        </section>
+
+        <!-- OFFICIAL IN-PAGE KEIN.AI ASSISTANT SECTION -->
+        <section class="kein-ai-card" id="kein-ai">
+          <div class="kein-header">
+            <div class="kein-brand">
+              <div class="kein-logo-2026" title="Official Kein.ai Logo">
+                <i class="fa-solid fa-brain"></i>
+              </div>
+              <div class="kein-title-box">
+                <h3>Kein.ai Assistant <span class="kein-badge-2026">OFFICIAL</span></h3>
+                <p>In-Page Google Web Search & AI Voice Assistant</p>
+              </div>
+            </div>
+            <i class="fa-solid fa-bolt" style="color: #00f0ff; font-size: 1.2rem;"></i>
+          </div>
+
+          <div class="kein-chat-box" id="kein-chat-messages">
+            <div class="kein-msg ai">
+              <strong>Kein.ai:</strong> Hello! Tap the microphone button to record your speech. Your voice will automatically record, convert to text, and execute your search!
+            </div>
+          </div>
+
+          <div class="kein-input-wrapper">
+            <button type="button" class="kein-voice-btn" id="voice-record-btn" onclick="toggleVoiceInput()" title="Click to record microphone speech">
+              <i class="fa-solid fa-microphone"></i>
+            </button>
+            <input type="text" id="kein-input-bar" placeholder="Click mic to record or type query here..." onkeydown="if(event.key==='Enter') executeKeinSearch()">
+            <button type="button" class="kein-send-btn" onclick="executeKeinSearch()">Search</button>
+          </div>
+        </section>
+
+        <!-- MULTI-PHOTO BATCH UPLOADER SECTION -->
+        <section class="info-section-card" style="margin-bottom: 1.5rem;">
+          <h2><i class="fa-solid fa-images"></i> Batch Photo Pouch & Save</h2>
+          <div style="display: flex; flex-direction: column; gap: 10px; margin-top: 10px;">
+            <input type="file" id="mediaInput" accept="image/*" multiple class="custom-input" />
+            <button id="uploadBtn" class="btn-submit"><i class="fa-solid fa-box-archive"></i> Pouch & Save All Photos</button>
+          </div>
+          <div id="mediaGrid" class="media-grid" style="margin-top: 15px;"></div>
+        </section>
+
+        <!-- ADDED MEDIA HUB SECTION -->
+        <h2>Media Hub</h2>
+        <!-- User Profile Card with Avatar Upload -->
+        <div class="profile-card">
+          <div class="avatar-upload">
+            <div class="avatar-preview">
+              <img id="imagePreview" src="https://via.placeholder.com/150" alt="Profile Picture">
+            </div>
+            <div class="avatar-edit">
+              <input type="file" id="imageUpload" accept=".png, .jpg, .jpeg" onchange="previewProfileImage(this)">
+              <label for="imageUpload" class="upload-btn">Upload Photo</label>
+            </div>
+          </div>
+          <h3 id="userName">User Name</h3>
+        </div>
+
+        <script>
+          function previewProfileImage(input) {
+            if (input.files && input.files[0]) {
+              const reader = new FileReader();
+              reader.onload = function(e) {
+                document.getElementById('imagePreview').src = e.target.result;
+              };
+              reader.readAsDataURL(input.files[0]);
+            }
+          }
+        </script>
+
+        <!-- MEDIA UPLOADER SECTION -->
+        <section class="info-section-card" style="margin-bottom: 1.5rem;">
+          <h2><i class="fa-solid fa-cloud-arrow-up"></i> Upload Photo or Video Live</h2>
+          
+          <form id="media-upload-form" onsubmit="uploadMediaToFirebase(event)" style="display: flex; flex-direction: column; gap: 10px;">
+            <input type="text" id="media-title" class="custom-input" placeholder="Enter title or caption..." required>
+            
+            <div style="display: flex; gap: 10px;">
+              <select id="media-type" class="settings-select" style="width: 140px;">
+                <option value="image">Photo</option>
+                <option value="video">Video</option>
+              </select>
+              <input type="file" id="media-file-input" accept="image/*,video/*" class="custom-input" required>
+            </div>
+
+            <button type="submit" id="upload-btn" class="btn-submit">
+              <i class="fa-solid fa-upload"></i> Post Live Worldwide
+            </button>
+          </form>
+          
+          <!-- Upload Progress Indicator -->
+          <div id="upload-progress" style="display:none; margin-top:10px; color: #00f0ff; font-weight: bold;">
+            <i class="fa-solid fa-spinner fa-spin"></i> Uploading media... <span id="progress-percent">0%</span>
+          </div>
+        </section>
+
+        <!-- LIVE COMMUNITY MEDIA GALLERY CONTAINER -->
+        <section class="grid gallery" id="community-media-container" style="margin-bottom: 2rem;">
+          <!-- Live uploaded media cards will appear here automatically -->
+        </section>
+
+        <!-- SERVICE RATES SECTION -->
+        <section class="services-list-container">
+          <h2><i class="fa-solid fa-tags"></i> Official Service Rates</h2>
+          <ul class="services-ul">
+            <li><i class="fa-solid fa-crown"></i> Rebecca Shoot <span class="price">500 RWF</span></li>
+            <li><i class="fa-solid fa-user-astronaut"></i> Special Studio Shoot <span class="price">500 RWF</span></li>
+            <li><i class="fa-solid fa-camera"></i> Photo in Studio <span class="price">500 RWF</span></li>
+            <li><i class="fa-solid fa-camera-retro"></i> Photo Out of Studio <span class="price">500 RWF</span></li>
+            <li><i class="fa-solid fa-id-badge"></i> Passport Photo <span class="price">500 RWF</span></li>
+            <li><i class="fa-solid fa-print"></i> Color Print Out <span class="price">100 RWF</span></li>
+            <li><i class="fa-solid fa-file-lines"></i> Black & White Print <span class="price">50 RWF</span></li>
+            <li><i class="fa-solid fa-building-columns"></i> Irembo Services (Declaration, Insurance, etc.) <span class="price">500 RWF</span></li>
+          </ul>
+        </section>
+
+        <!-- PORTFOLIO / GALLERY CARDS -->
+        <section class="grid gallery" id="portfolio">
+
+          <!-- REBECCA PORTRAIT CARD -->
+          <div class="card">
+            <div class="image-wrapper" onclick="openLightbox('https://lh3.googleusercontent.com/d/1CyNftKcnXPxLBFfA7GOeXFgJ8aea_KK5')" title="Click to view full photo of Rebecca">
+              <img src="https://lh3.googleusercontent.com/d/1CyNftKcnXPxLBFfA7GOeXFgJ8aea_KK5" alt="Rebecca Special Shoot" class="main-card-img">
+            </div>
+            <div class="card-content">
+              <h3><i class="fa-solid fa-crown"></i> Rebecca - Studio Shoot</h3>
+              <p>Exclusive High-Definition Royal Portrait session for Rebecca. Tailored lighting, premium color grading, and studio retouching by Rurangwa Image Studio.</p>
+              <button class="btn-submit btn-download" onclick="downloadFileToDevice('https://lh3.googleusercontent.com/d/1CyNftKcnXPxLBFfA7GOeXFgJ8aea_KK5', 'Rebecca_Portrait.jpg')">
+                <i class="fa-solid fa-download"></i> Save HD Photo
+              </button>
+            </div>
+          </div>
+
+          <!-- SPECIAL REQUEST PORTRAIT CARD -->
+          <div class="card">
+            <div class="image-wrapper" style="height: auto; background: transparent;" onclick="openLightbox('https://lh3.googleusercontent.com/d/1e_zlORl0nSAqwTwk4MsVcp9hP03O1Luu')" title="Click to view full photo">
+              <img src="https://lh3.googleusercontent.com/d/1e_zlORl0nSAqwTwk4MsVcp9hP03O1Luu" alt="Special Request Shoot" class="main-card-img" style="object-fit: contain; width: 100%; height: auto;">
+            </div>
+            <div class="card-content">
+              <h3><i class="fa-solid fa-user-astronaut"></i> Special Studio Capture</h3>
+              <p>Professional capture rendered with modern contrast enhancements, perfectly capturing details and showing every aspect of the design.</p>
+              <button class="btn-submit btn-download" onclick="downloadFileToDevice('https://lh3.googleusercontent.com/d/1e_zlORl0nSAqwTwk4MsVcp9hP03O1Luu', 'Special_Capture.jpg')">
+                <i class="fa-solid fa-download"></i> Save HD Photo
+              </button>
+            </div>
+          </div>
+
+          <!-- ENLARGED PORTRAIT PHOTO CARD -->
+          <div class="card featured-portrait">
+            <div class="image-wrapper" onclick="openLightbox('https://lh3.googleusercontent.com/d/1j54reL4WMCOHNfQnp8kYXjt6OoxDIIEv')" title="Click to view full HD portrait">
+              <img src="https://lh3.googleusercontent.com/d/1j54reL4WMCOHNfQnp8kYXjt6OoxDIIEv" alt="High-Definition Studio Portrait" class="main-card-img">
+            </div>
+            <div class="card-content">
+              <h3><i class="fa-solid fa-portrait"></i> Featured High-Definition Studio Portrait</h3>
+              <p>Our featured studio portrait lighting capture. Shot using advanced studio lighting rigs, background cleanup, and customized retouching tailored for high-impact professional profiles, media covers, and personal branding in Huye.</p>
+              <button class="btn-submit btn-download" onclick="downloadFileToDevice('https://lh3.googleusercontent.com/d/1j54reL4WMCOHNfQnp8kYXjt6OoxDIIEv', 'HD_Studio_Portrait.jpg')">
+                <i class="fa-solid fa-download"></i> Save HD Portrait
+              </button>
+            </div>
+          </div>
+
+          <!-- PASSPORT & VISA PHOTOS -->
+          <div class="card">
+            <div class="image-wrapper" style="height: auto; background: transparent;" onclick="openLightbox('https://lh3.googleusercontent.com/d/1-IIYX7y1yxpvqws7pDalRIbpwxzuh729')" title="Click to view full HD passport image">
+              <img src="https://lh3.googleusercontent.com/d/1-IIYX7y1yxpvqws7pDalRIbpwxzuh729" alt="Passport and Visa Photos" class="main-card-img" style="object-fit: contain; width: 100%; height: auto;">
+            </div>
+            <div class="card-content">
+              <h3><i class="fa-solid fa-id-badge"></i> Official Passport & Visa Photography</h3>
+              <p>Compliant passport and visa photography configured to exact biometric specifications for Irembo, Interpol, travel passports, and legal documents with immediate background adjustment.</p>
+              <button class="btn-submit btn-download" onclick="downloadFileToDevice('https://lh3.googleusercontent.com/d/1-IIYX7y1yxpvqws7pDalRIbpwxzuh729', 'Passport_Photo.jpg')">
+                <i class="fa-solid fa-download"></i> Save Passport Photo
+              </button>
+            </div>
+          </div>
+
+          <!-- CAMERA & STUDIO EQUIPMENT SETUP -->
+          <div class="card">
+            <div class="image-wrapper" onclick="openLightbox('https://lh3.googleusercontent.com/d/1RVMIPsIu9N1M1cZCTu0RG1vvARS4SFO0')" title="Click to view studio gear setup">
+              <img src="https://lh3.googleusercontent.com/d/1RVMIPsIu9N1M1cZCTu0RG1vvARS4SFO0" alt="Studio Camera Equipment" class="main-card-img">
+            </div>
+            <div class="card-content">
+              <h3><i class="fa-solid fa-camera"></i> Professional Studio Camera Gear</h3>
+              <p>At Rurangwa Image Studio, we deploy professional cameras, high-grade lenses, and modern stabilization systems to ensure crystal-clear photography and high-definition video production for all indoor and outdoor shoots.</p>
+              <button class="btn-submit btn-download" onclick="downloadFileToDevice('https://lh3.googleusercontent.com/d/1RVMIPsIu9N1M1cZCTu0RG1vvARS4SFO0', 'Studio_Gear.jpg')">
+                <i class="fa-solid fa-download"></i> Save Gear Image
+              </button>
+            </div>
+          </div>
+
+          <!-- AI EDITING & GRAPHIC DESIGN WORKSTATION -->
+          <div class="card">
+            <div class="image-wrapper" onclick="openLightbox('https://lh3.googleusercontent.com/d/1MmZWHq4AkQeFWwsoCLzKt3T5SooQV0pm')" title="Click to view editing setup">
+              <img src="https://lh3.googleusercontent.com/d/1MmZWHq4AkQeFWwsoCLzKt3T5SooQV0pm" alt="AI Photo Editing & Graphic Design" class="main-card-img">
+            </div>
+            <div class="card-content">
+              <h3><i class="fa-solid fa-laptop-code"></i> AI Photo Editing & Graphic Design Studio</h3>
+              <p>Our dedicated editing suite handles resolution upgrades (up to 4K/8K quality), customized background removal, branding logo overlays, and precision photo enhancements led by Pop Kein.</p>
+              <button class="btn-submit btn-download" onclick="downloadFileToDevice('https://lh3.googleusercontent.com/d/1MmZWHq4AkQeFWwsoCLzKt3T5SooQV0pm', 'Editing_Workstation.jpg')">
+                <i class="fa-solid fa-download"></i> Save Workspace Image
+              </button>
+            </div>
+          </div>
+
+          <!-- HUYE STUDIO LOCATION & IREMBO WORKSTATION -->
+          <div class="card">
+            <div class="image-wrapper" onclick="openLightbox('https://lh3.googleusercontent.com/d/1-Og_PHqIgB85fiEXBEUs-75y_pXKNtV3')" title="Click to view studio location">
+              <img src="https://lh3.googleusercontent.com/d/1-Og_PHqIgB85fiEXBEUs-75y_pXKNtV3" alt="Rurangwa Studio Huye Location" class="main-card-img">
+            </div>
+            <div class="card-content">
+              <h3><i class="fa-solid fa-building"></i> Studio Space & Irembo E-Services Center</h3>
+              <p>Our physical studio center in Huye (Butare town) welcomes clients for walk-in portrait shoots, rapid document scanning, color printing, and full online assistance for official government e-services.</p>
+              <button class="btn-submit btn-download" onclick="downloadFileToDevice('https://lh3.googleusercontent.com/d/1-Og_PHqIgB85fiEXBEUs-75y_pXKNtV3', 'Studio_Location.jpg')">
+                <i class="fa-solid fa-download"></i> Save Location Image
+              </button>
+            </div>
+          </div>
+
+        </section>
+
+        <!-- REVIEWS SECTION -->
+        <section class="info-section-card" id="reviews">
+          <h2><i class="fa-solid fa-comments"></i> Rate & Write a Review</h2>
+          
+          <form onsubmit="submitUserReview(event)" style="margin-bottom: 1.5rem; background: var(--input-bg); padding: 12px; border-radius: 8px; border: 1px solid var(--border-color);">
+            <div class="rating-stars" id="star-picker">
+              <i class="fa-solid fa-star active" data-value="1" onclick="selectRating(1)"></i>
+              <i class="fa-solid fa-star active" data-value="2" onclick="selectRating(2)"></i>
+              <i class="fa-solid fa-star active" data-value="3" onclick="selectRating(3)"></i>
+              <i class="fa-solid fa-star active" data-value="4" onclick="selectRating(4)"></i>
+              <i class="fa-solid fa-star active" data-value="5" onclick="selectRating(5)"></i>
+            </div>
+            <textarea id="comment-input-text" class="custom-input" rows="3" placeholder="Write your review or experience here..." required style="resize: vertical; margin-bottom: 8px;"></textarea>
+            <button type="submit" class="btn-submit" style="width: auto; padding: 8px 18px;">Post Review Live as <span id="review-btn-name">Visitor</span></button>
+          </form>
+
+          <!-- POP KEIN NAME & CREATOR BADGE DISPLAYED DIRECTLY ABOVE COMMENTS -->
+          <div class="pop-kein-author-banner">
+            <div class="author-text">
+              <i class="fa-solid fa-certificate" style="color: #00f0ff; margin-right: 6px;"></i> Official Studio Hub Created by <span>Pop Kein</span> (Huye, Rwanda)
+            </div>
+            <div style="font-size: 0.75rem; color: #a0a5b5;"><i class="fa-solid fa-globe"></i> Permanent Online</div>
+          </div>
+
+          <h4><i class="fa-solid fa-list"></i> Community Comments (Permanently Saved)</h4>
+          <div class="comments-list" id="comments-container">
+            <p style="opacity: 0.7; font-size: 0.85rem;" id="loading-reviews-text"><i class="fa-solid fa-spinner fa-spin"></i> Loading permanent community reviews...</p>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <!-- LIGHTBOX MODAL -->
+    <div id="image-lightbox-modal" onclick="closeLightbox()">
+      <span class="lightbox-close">&times;</span>
+      <img id="lightbox-img-element" src="" alt="Full Preview">
+    </div>
+
+    <!-- ABOUT US MODAL -->
+    <div class="modal-overlay" id="about-modal">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h3><i class="fa-solid fa-circle-info"></i> About Us</h3>
+          <button class="modal-close" onclick="closeModal('about-modal')">✕</button>
+        </div>
+        <div style="text-align: left; font-size: 0.85rem; line-height: 1.6;">
+          <p><strong>Rurangwa Image Studio</strong> (Created by <strong>Pop kein</strong>) is a high-tech media studio and government e-services center based in Huye, Butare town, Rwanda.</p>
+          <p style="margin-top: 8px;">We specialize in:</p>
+          <ul style="margin-left: 20px; margin-top: 4px;">
+            <li>Professional photo studio & outdoor photoshoots</li>
+            <li>Passport & Visa standard photos</li>
+            <li>Color & Black/White printing & high-resolution scanning</li>
+            <li>Irembo government service applications (Declarations, Insurances, Licenses, etc.)</li>
+          </ul>
+          <p style="margin-top: 10px;">Contact us via WhatsApp: <strong>+250 788 336 694</strong></p>
+        </div>
+        <button class="btn-submit" style="margin-top: 15px;" onclick="closeModal('about-modal')">Close</button>
+      </div>
+    </div>
+
+    <!-- PRIVACY POLICY MODAL -->
+    <div class="modal-overlay" id="privacy-modal">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h3><i class="fa-solid fa-user-shield"></i> Privacy & Policy</h3>
+          <button class="modal-close" onclick="closeModal('privacy-modal')">✕</button>
+        </div>
+        <div style="text-align: left; font-size: 0.85rem; line-height: 1.6;">
+          <p>At <strong>Rurangwa Image Studio</strong>, we are committed to keeping your personal data secure.</p>
+          <p style="margin-top: 8px;"><strong>Data Usage:</strong> Any user details provided during online reviews are used strictly to provide you with service updates and community interaction.</p>
+          <p style="margin-top: 8px;"><strong>Irembo Security:</strong> Official application data processed through our workstation is kept confidential and strictly handled under official Rwandan regulatory guidelines.</p>
+        </div>
+        <button class="btn-submit" style="margin-top: 15px;" onclick="closeModal('privacy-modal')">Close</button>
+      </div>
+    </div>
+
+    <!-- PROFILE & LOGIN MODAL -->
+    <div class="modal-overlay" id="profile-modal">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h3><i class="fa-solid fa-id-card"></i> Account & Sign In</h3>
+          <button class="modal-close" onclick="closeModal('profile-modal')">✕</button>
+        </div>
+
+        <div style="text-align: center; margin-bottom: 1rem;">
+          <input type="file" id="profile-photo-input" accept="image/*" style="display: none;" onchange="handlePhotoUpload(event)">
+          
+          <div class="profile-camera-avatar" id="avatar-container" onclick="document.getElementById('profile-photo-input').click()" title="Click to upload profile photo">
+            <i class="fa-solid fa-camera-retro"></i>
+            <span class="avatar-overlay-text"><i class="fa-solid fa-plus"></i> Upload Photo</span>
+          </div>
+          
+          <h4 id="profile-display-name" style="font-size: 1.2rem; color: #00f0ff;">Visitor</h4>
+          <p style="font-size: 0.8rem; opacity: 0.8; margin-top: 5px;">Manage your profile or sign in to save your settings.</p>
+
+          <button class="btn-submit" style="margin-top: 12px;" onclick="closeModal('profile-modal')">Save Profile</button>
+
+          <div class="divider-or">OR</div>
+
+          <button type="button" class="google-signin-btn" onclick="signInWithGoogle()">
+            <svg class="google-icon" viewBox="0 0 24 24">
+              <path fill="#4285F4" d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z"/>
+              <path fill="#34A853" d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z"/>
+              <path fill="#FBBC05" d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.06H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.94l2.85-2.22.81-.63z"/>
+              <path fill="#EA4335" d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.06l3.66 2.84c.87-2.6 3.3-4.52 6.16-4.52z"/>
+            </svg>
+            Sign in with Google
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- SETTINGS & PERMISSIONS MODAL -->
+    <div class="modal-overlay" id="settings-modal">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h3><i class="fa-solid fa-sliders"></i> Studio App Settings</h3>
+          <button class="modal-close" onclick="closeModal('settings-modal')">✕</button>
+        </div>
+
+        <img src="https://lh3.googleusercontent.com/d/1lXVYBRH70Y1kk6H31RXO_gvdxlh7XOPQ" alt="Studio Location Image" class="settings-logo-img" onclick="openLightbox('https://lh3.googleusercontent.com/d/1lXVYBRH70Y1kk6H31RXO_gvdxlh7XOPQ')" title="Click to view full image">
+        <h4 style="font-size: 0.95rem; margin-bottom: 12px; color: #00f0ff;">Rurangwa Image Studio Settings</h4>
+
+        <div style="text-align: left; margin-bottom: 1.2rem;">
+          <h5 style="font-size: 0.85rem; margin-bottom: 8px; color: #00f0ff;"><i class="fa-solid fa-language"></i> Select Website Language</h5>
+          <select id="settings-language-select" class="settings-select" onchange="translatePageLanguage(this.value)">
+            <option value="en">English (US)</option>
+            <option value="rw">Kinyarwanda</option>
+            <option value="fr">Français (French)</option>
+            <option value="sw">Kiswahili (Swahili)</option>
+            <option value="es">Español (Spanish)</option>
+            <option value="de">Deutsch (German)</option>
+            <option value="zh-CN">中文 (Chinese)</option>
+            <option value="ar">العربية (Arabic)</option>
+            <option value="pt">Português (Portuguese)</option>
+          </select>
+        </div>
+
+        <div style="text-align: left; margin-bottom: 1.2rem;">
+          <h5 style="font-size: 0.85rem; margin-bottom: 8px; color: #ff007f;"><i class="fa-solid fa-shield-halved"></i> Permissions Granted</h5>
+          <div class="permission-item">
+            <span><i class="fa-solid fa-camera" style="color:#00f0ff;"></i> Camera Access</span>
+            <input type="checkbox" id="perm-camera" checked onchange="togglePermission('Camera', this.checked)">
+          </div>
+        </div>
+
+        <button class="btn-submit" onclick="closeModal('settings-modal')">Apply Settings</button>
+      </div>
+    </div>
+
+    <footer>
+      <p>&copy; Rurangwa Image Studio. All rights reserved.</p>
+      <p>Created by <strong>Pop kein</strong> | Huye, Butare Town, Rwanda</p>
+      <p style="margin-top: 5px;"><i class="fa-brands fa-whatsapp" style="color: #25D366;"></i> Phone / WhatsApp: <a href="https://wa.me/250788336694" target="_blank" style="color: #25D366; font-weight: bold;">+250 788 336 694</a></p>
+    </footer>
+
+  </div>
+
+  <script>
+    let currentUser = { name: "Visitor" };
+    let currentRatingValue = 5;
+    let currentProfileImg = null;
+    let isRecording = false;
+    let recognition = null;
+
+    // INTEGRATED BATCH PHOTO UPLOADER SCRIPT
+    document.addEventListener('DOMContentLoaded', () => {
+      const mediaInput = document.getElementById('mediaInput');
+      const uploadBtn = document.getElementById('uploadBtn');
+      const mediaGrid = document.getElementById('mediaGrid');
+
+      if (uploadBtn) {
+        uploadBtn.addEventListener('click', async () => {
+          const files = mediaInput.files;
+          if (!files.length) return alert('Select photos first.');
+
+          uploadBtn.textContent = 'Uploading...';
+          uploadBtn.disabled = true;
+
+          try {
+            const uploadPromises = Array.from(files).map(async (file) => {
+              const storageRef = storage.ref(`hub_media/${Date.now()}_${file.name}`);
+              const snapshot = await storageRef.put(file);
+              const url = await snapshot.ref.getDownloadURL();
+              renderImageCard(url);
+              return url;
+            });
+
+            const savedUrls = await Promise.all(uploadPromises);
+            console.log('Saved image URLs:', savedUrls);
+            alert(`${savedUrls.length} photos successfully uploaded!`);
+          } catch (err) {
+            console.error(err);
+            alert('Upload failed.');
+          } finally {
+            uploadBtn.textContent = 'Pouch & Save All Photos';
+            uploadBtn.disabled = false;
+            mediaInput.value = '';
+          }
+        });
+      }
+
+      function renderImageCard(url) {
+        const card = document.createElement('div');
+        card.className = 'card';
+        card.innerHTML = `
+          <div class="image-wrapper" onclick="openLightbox('${url}')">
+            <img src="${url}" class="main-card-img" alt="Saved Media" loading="lazy" />
+          </div>
+          <div class="card-content">
+            <button class="btn-submit btn-download" onclick="downloadFileToDevice('${url}', 'Pouched_Photo.jpg')">
+              <i class="fa-solid fa-download"></i> Save HD Photo
+            </button>
+          </div>
+        `;
+        mediaGrid.appendChild(card);
+      }
+    });
+
+    // LOCAL STORAGE PERMANENT REVIEWS DUAL STORAGE ENGINE
+    function getLocalSavedReviews() {
+      try {
+        const saved = localStorage.getItem('rurangwa_permanent_reviews');
+        return saved ? JSON.parse(saved) : [];
+      } catch (e) {
+        return [];
+      }
+    }
+
+    function saveReviewLocally(reviewObj) {
+      try {
+        const reviews = getLocalSavedReviews();
+        reviews.unshift(reviewObj);
+        localStorage.setItem('rurangwa_permanent_reviews', JSON.stringify(reviews));
+      } catch (e) {
+        console.warn("Could not save to local storage:", e);
+      }
+    }
+
+    function renderReviews(reviewsArray) {
+      const container = document.getElementById('comments-container');
+      container.innerHTML = '';
+
+      if (!reviewsArray || reviewsArray.length === 0) {
+        container.innerHTML = `<div class="comment-item"><div class="comment-body">No reviews yet. Be the first to leave a review!</div></div>`;
+        return;
+      }
+
+      reviewsArray.forEach((data) => {
+        const starStr = '★'.repeat(data.rating || 5) + '☆'.repeat(5 - (data.rating || 5));
+        
+        let avatarHtml = data.avatar 
+          ? `<img src="${data.avatar}" class="comment-avatar" alt="Avatar">`
+          : `<div class="comment-avatar" style="display:flex;align-items:center;justify-content:center;background:#12133e;font-size:1.1rem;"><i class="fa-solid fa-user"></i></div>`;
+
+        const commentCard = document.createElement('div');
+        commentCard.className = 'comment-item';
+        commentCard.innerHTML = `
+          <div class="comment-header">
+            <div class="comment-header-inner">
+              ${avatarHtml}
+              <span class="comment-author">${data.author || 'Anonymous'}</span>
+            </div>
+            <span class="comment-rating">${starStr}</span>
+          </div>
+          <div class="comment-body">${data.text || ''}</div>
+        `;
+        container.appendChild(commentCard);
+      });
+    }
+
+    // IMMEDIATE LOAD & DIRECT REDIRECT TO HOME
+    function hideLoaderAndGoHome() {
+      const appWrapper = document.getElementById('app-content-wrapper');
+      if (appWrapper) appWrapper.classList.remove('blurred');
+      window.location.hash = "home";
+    }
+
+    document.addEventListener('DOMContentLoaded', () => {
+
+      // INTRO VIDEO LOGIC
+      const introVideo = document.getElementById('introVideo');
+      const introOverlay = document.getElementById('intro-video-overlay');
+
+      function finishIntro() {
+        if(introOverlay) {
+          introOverlay.style.opacity = '0';
+          setTimeout(() => {
+            introOverlay.style.display = 'none';
+            hideLoaderAndGoHome();
+          }, 500);
+        } else {
+          hideLoaderAndGoHome();
+        }
+      }
+
+      setTimeout(finishIntro, 2500);
+
+      if (introVideo) {
+        introVideo.addEventListener('ended', finishIntro);
+        introVideo.addEventListener('error', finishIntro);
+      } else {
+        finishIntro();
+      }
+
+      // Load permanent reviews initially from localStorage as immediate backup
+      const localReviews = getLocalSavedReviews();
+      if (localReviews.length > 0) {
+        renderReviews(localReviews);
+      }
+
+      try {
+        listenForRealtimeReviews();
+        listenForRealtimeMedia();
+      } catch (err) {
+        console.warn("Firebase not connected yet. Serving persistent local storage reviews.");
+      }
+    });
+
+    // UPLOAD MEDIA TO FIREBASE
+    function uploadMediaToFirebase(e) {
+      e.preventDefault();
+      
+      const title = document.getElementById('media-title').value.trim();
+      const type = document.getElementById('media-type').value;
+      const fileInput = document.getElementById('media-file-input');
+      const file = fileInput.files[0];
+
+      if (!file) return;
+
+      const progressDiv = document.getElementById('upload-progress');
+      const percentText = document.getElementById('progress-percent');
+      const uploadBtn = document.getElementById('upload-btn');
+
+      progressDiv.style.display = 'block';
+      uploadBtn.disabled = true;
+
+      const storageRef = storage.ref('community_uploads/' + Date.now() + '_' + file.name);
+      const uploadTask = storageRef.put(file);
+
+      uploadTask.on('state_changed', 
+        (snapshot) => {
+          const progress = Math.round((snapshot.bytesTransferred / snapshot.totalBytes) * 100);
+          percentText.innerText = progress + '%';
+        }, 
+        (error) => {
+          console.error("Upload error:", error);
+          alert("Upload failed. Ensure your Firebase configuration is accurate.");
+          progressDiv.style.display = 'none';
+          uploadBtn.disabled = false;
+        }, 
+        () => {
+          uploadTask.snapshot.ref.getDownloadURL().then((downloadURL) => {
+            db.collection('uploads').add({
+              title: title,
+              type: type,
+              url: downloadURL,
+              author: currentUser.name || "Anonymous",
+              timestamp: firebase.firestore.FieldValue.serverTimestamp()
+            }).then(() => {
+              document.getElementById('media-upload-form').reset();
+              progressDiv.style.display = 'none';
+              uploadBtn.disabled = false;
+              alert("Media published successfully!");
+            });
+          });
+        }
+      );
+    }
+
+    // LISTEN FOR REAL-TIME MEDIA UPLOADS WORLDWIDE
+    function listenForRealtimeMedia() {
+      db.collection('uploads')
+        .orderBy('timestamp', 'desc')
+        .onSnapshot((snapshot) => {
+          const container = document.getElementById('community-media-container');
+          container.innerHTML = '';
+
+          snapshot.forEach((doc) => {
+            const data = doc.data();
+            const card = document.createElement('div');
+            card.className = 'card media-item-card';
+            card.setAttribute('data-title', (data.title || '').toLowerCase());
+
+            let mediaElement = data.type === 'video'
+              ? `<video src="${data.url}" controls style="width:100%; height:280px; object-fit:cover; border-radius:8px;"></video>`
+              : `<div class="image-wrapper" onclick="openLightbox('${data.url}')">
+                   <img src="${data.url}" class="main-card-img" alt="${data.title}">
+                 </div>`;
+
+            card.innerHTML = `
+              ${mediaElement}
+              <div class="card-content" style="margin-top: 10px;">
+                <h3><i class="fa-solid ${data.type === 'video' ? 'fa-video' : 'fa-image'}"></i> ${data.title}</h3>
+                <p style="font-size: 0.75rem; color: #a0a5b5;">Uploaded by: <strong>${data.author}</strong></p>
+                <button class="btn-submit btn-download" onclick="downloadFileToDevice('${data.url}', '${data.title || 'media'}')">
+                  <i class="fa-solid fa-download"></i> Save Media
+                </button>
+              </div>
+            `;
+            container.appendChild(card);
+          });
+        }, (error) => {
+          console.error("Error listening for media uploads:", error);
+        });
+    }
+
+    // GOOGLE SIGN IN FUNCTION
+    function signInWithGoogle() {
+      const provider = new firebase.auth.GoogleAuthProvider();
+      auth.signInWithPopup(provider)
+        .then((result) => {
+          const user = result.user;
+          currentUser.name = user.displayName || user.email;
+          document.getElementById('profile-display-name').innerText = currentUser.name;
+          document.getElementById('nav-user-name').innerText = currentUser.name;
+          document.getElementById('review-btn-name').innerText = currentUser.name;
+          if (user.photoURL) {
+            currentProfileImg = user.photoURL;
+            const avatarContainer = document.getElementById('avatar-container');
+            avatarContainer.innerHTML = `
+              <img src="${user.photoURL}" alt="Profile Photo">
+              <span class="avatar-overlay-text"><i class="fa-solid fa-pen"></i> Change</span>
+            `;
+          }
+          closeModal('profile-modal');
+        })
+        .catch((error) => {
+          console.error("Sign in error:", error);
+          alert("Sign in failed. Ensure Firebase parameters are properly configured.");
+        });
+    }
+
+    // REAL-TIME FIRESTORE REVIEWS DATABASE WITH PERMANENT LOCAL PERSISTENCE FALLBACK
+    function listenForRealtimeReviews() {
+      db.collection('reviews')
+        .orderBy('timestamp', 'desc')
+        .onSnapshot((snapshot) => {
+          if (snapshot.empty && getLocalSavedReviews().length === 0) {
+            renderReviews([]);
+            return;
+          }
+
+          const onlineReviews = [];
+          snapshot.forEach((doc) => {
+            onlineReviews.push(doc.data());
+          });
+
+          // Combine Firestore and LocalStorage persistent reviews without duplicates
+          const localReviews = getLocalSavedReviews();
+          const mergedReviews = [...onlineReviews];
+          
+          localReviews.forEach(localRev => {
+            if (!mergedReviews.some(r => r.text === localRev.text && r.author === localRev.author)) {
+              mergedReviews.push(localRev);
+            }
+          });
+
+          renderReviews(mergedReviews);
+        }, (error) => {
+          console.warn("Firebase snapshot fallback triggered. Serving local permanent reviews.");
+          renderReviews(getLocalSavedReviews());
+        });
+    }
+
+    // SUBMIT REVIEW (PERSISTED PERMANENTLY IN FIREBASE + LOCALSTORAGE)
+    function submitUserReview(e) {
+      e.preventDefault();
+      const textInput = document.getElementById('comment-input-text');
+      const text = textInput.value.trim();
+      if (!text) return;
+
+      const newReview = {
+        author: currentUser.name || "Visitor",
+        rating: currentRatingValue,
+        text: text,
+        avatar: currentProfileImg || null,
+        timestamp: new Date().toISOString()
+      };
+
+      // Always save locally so comments are 100% permanent regardless of network
+      saveReviewLocally(newReview);
+
+      // Render updated list instantly
+      const currentLocal = getLocalSavedReviews();
+      renderReviews(currentLocal);
+
+      // Save online to Firebase Firestore
+      try {
+        db.collection('reviews').add({
+          author: newReview.author,
+          rating: newReview.rating,
+          text: newReview.text,
+          avatar: newReview.avatar,
+          timestamp: firebase.firestore.FieldValue.serverTimestamp()
+        }).then(() => {
+          textInput.value = '';
+        }).catch((error) => {
+          console.warn("Saved to local storage permanently, online sync queued.");
+          textInput.value = '';
+        });
+      } catch (err) {
+        textInput.value = '';
+      }
+    }
+
+    // INITIALIZE REAL-TIME SPEECH RECOGNITION ENGINE
+    function setupVoiceRecognition() {
+      const SpeechRecognition = window.SpeechRecognition || window.webkitSpeechRecognition;
+      
+      if (SpeechRecognition) {
+        recognition = new SpeechRecognition();
+        recognition.continuous = false;
+        recognition.interimResults = true;
+        recognition.lang = 'en-US';
+
+        recognition.onstart = function() {
+          isRecording = true;
+          const micBtn = document.getElementById('voice-record-btn');
+          micBtn.classList.add('recording');
+          document.getElementById('kein-input-bar').placeholder = "Listening to your voice... Speak now!";
+        };
+
+        recognition.onresult = function(event) {
+          let transcript = Array.from(event.results)
+            .map(result => result[0].transcript)
+            .join('');
+
+          const inputBar = document.getElementById('kein-input-bar');
+          inputBar.value = transcript;
+
+          if (event.results[0].isFinal) {
+            inputBar.placeholder = "Click mic to record or type query here...";
+            executeKeinSearch();
+          }
+        };
+
+        recognition.onend = function() {
+          isRecording = false;
+          const micBtn = document.getElementById('voice-record-btn');
+          if (micBtn) micBtn.classList.remove('recording');
+          document.getElementById('kein-input-bar').placeholder = "Click mic to record or type query here...";
+        };
+
+        recognition.onerror = function(e) {
+          isRecording = false;
+          const micBtn = document.getElementById('voice-record-btn');
+          if (micBtn) micBtn.classList.remove('recording');
+          document.getElementById('kein-input-bar').placeholder = "Click mic to record or type query here...";
+          console.warn("Speech recognition notice: " + e.error);
+        };
+      }
+    }
+
+    // TOGGLE MICROPHONE VOICE RECORDING
+    function toggleVoiceInput() {
+      if (!recognition) setupVoiceRecognition();
+
+      if (!recognition) {
+        alert("Microphone recognition is not supported on this device/browser. Please type your text query manually.");
+        return;
+      }
+
+      if (isRecording) {
+        recognition.stop();
+      } else {
+        try {
+          recognition.start();
+        } catch (err) {
+          recognition.stop();
+          setTimeout(() => recognition.start(), 200);
+        }
+      }
+    }
+
+    window.addEventListener('DOMContentLoaded', () => {
+      setupVoiceRecognition();
+    });
+
+    function openLightbox(imgUrl) {
+      document.getElementById('lightbox-img-element').src = imgUrl;
+      document.getElementById('image-lightbox-modal').style.display = 'flex';
+    }
+
+    function closeLightbox() {
+      document.getElementById('image-lightbox-modal').style.display = 'none';
+    }
+
+    function executeKeinSearchFromTop(query) {
+      if (!query.trim()) return;
+      document.getElementById('kein-input-bar').value = query;
+      window.location.hash = "kein-ai";
+      executeKeinSearch();
+    }
+
+    // SEARCH ENGINE FOR COMMUNITY MEDIA & STUDIO SERVICES
+    function executeKeinSearch() {
+      const inputBar = document.getElementById('kein-input-bar');
+      const query = inputBar.value.trim();
+      if (!query) return;
+
+      const chatBox = document.getElementById('kein-chat-messages');
+
+      const userMsg = document.createElement('div');
+      userMsg.className = 'kein-msg user';
+      userMsg.innerText = query;
+      chatBox.appendChild(userMsg);
+
+      inputBar.value = '';
+      chatBox.scrollTop = chatBox.scrollHeight;
+
+      const searchTerm = query.toLowerCase();
+      const mediaCards = document.querySelectorAll('.media-item-card');
+
+      mediaCards.forEach((card) => {
+        const title = card.getAttribute('data-title');
+        if (title && title.includes(searchTerm)) {
+          card.style.display = 'flex';
+        } else {
+          card.style.display = 'none';
+        }
+      });
+
+      const aiMsg = document.createElement('div');
+      aiMsg.className = 'kein-msg ai';
+      aiMsg.innerHTML = `<strong>Kein.ai:</strong> Processing search for "<em>${query}</em>"...`;
+      chatBox.appendChild(aiMsg);
+      chatBox.scrollTop = chatBox.scrollHeight;
+
+      setTimeout(() => {
+        aiMsg.innerHTML = `<strong>Kein.ai Assistant Response:</strong><br>` + generateWebAnswer(query);
+        chatBox.scrollTop = chatBox.scrollHeight;
+      }, 800);
+    }
+
+    function generateWebAnswer(q) {
+      const lower = q.toLowerCase();
+      if (lower.includes('photo') || lower.includes('price') || lower.includes('cost') || lower.includes('irembo') || lower.includes('rebecca')) {
+        return `Official rates at Rurangwa Image Studio:<br>• Rebecca Shoot: 500 RWF<br>• Studio Portraits: 500 RWF<br>• Passport Photos: 500 RWF<br>• Outdoor Photos: 500 RWF<br>• Color Print: 100 RWF<br>• Irembo Applications: 500 RWF.`;
+      } else if (lower.includes('location') || lower.includes('where') || lower.includes('huye')) {
+        return `Rurangwa Image Studio is located in Huye, Butare town, Rwanda. Contact or WhatsApp us directly at <strong>+250 788 336 694</strong>.`;
+      } else {
+        return `Search completed for <strong>"${q}"</strong>.<br>Rurangwa Studio AI Assistant processed your entry successfully!`;
+      }
+    }
+
+    function translatePageLanguage(langCode) {
+      const googleCombo = document.querySelector('.goog-te-combo');
+      if (googleCombo) {
+        googleCombo.value = langCode;
+        googleCombo.dispatchEvent(new Event('change'));
+      } else {
+        alert("Language Translation Engine initializing... Please try again in 2 seconds.");
+      }
+    }
+
+    function downloadFileToDevice(fileUrl, fileName) {
+      fetch(fileUrl)
+        .then(response => response.blob())
+        .then(blob => {
+          const blobUrl = window.URL.createObjectURL(blob);
+          const a = document.createElement('a');
+          a.style.display = 'none';
+          a.href = blobUrl;
+          a.download = fileName;
+          document.body.appendChild(a);
+          a.click();
+          window.URL.revokeObjectURL(blobUrl);
+          document.body.removeChild(a);
+        })
+        .catch(() => {
+          window.open(fileUrl, '_blank');
+        });
+    }
+
+    function togglePermission(permName, isChecked) {
+      console.log(`Permission ${permName} set to: ${isChecked ? 'Granted' : 'Denied'}`);
+    }
+
+    function handlePhotoUpload(event) {
+      const file = event.target.files[0];
+      if (file) {
+        const reader = new FileReader();
+        reader.onload = function(e) {
+          currentProfileImg = e.target.result;
+          const avatarContainer = document.getElementById('avatar-container');
+          avatarContainer.innerHTML = `
+            <img src="${e.target.result}" alt="Profile Photo">
+            <span class="avatar-overlay-text"><i class="fa-solid fa-pen"></i> Change</span>
+          `;
+        };
+        reader.readAsDataURL(file);
+      }
+    }
+
+    function selectRating(val) {
+      currentRatingValue = val;
+      const stars = document.querySelectorAll('#star-picker i');
+      stars.forEach((star, index) => {
+        if (index < val) star.classList.add('active');
+        else star.classList.remove('active');
+      });
+    }
+
+    function openModal(id) { document.getElementById(id).style.display = 'flex'; }
+    function closeModal(id) { document.getElementById(id).style.display = 'none'; }
+  </script>
+</body>
+</html>
